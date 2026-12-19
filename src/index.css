@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Color Palette */
+  --color-forest: #14251d;
+  --color-forest-light: #1c3328;
+  --color-charcoal: #151817;
+  --color-charcoal-light: #1e2321;
+  --color-ivory: #f4efe5;
+  --color-ivory-muted: #d9d1c2;
+  --color-bamboo: #d8bc8e;
+  --color-gold: #c5a46d;
+  --color-gold-light: #d7ba86;
+  --color-gold-dark: #9e804e;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Letter Spacing */
+  --tracking-editorial: 0.18em;
+  --tracking-luxury: 0.08em;
+
+  /* Shadows */
+  --shadow-luxury: 0 24px 60px -15px rgba(0, 0, 0, 0.55);
+  --shadow-gold-glow: 0 0 40px -10px rgba(197, 164, 109, 0.25);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-charcoal);
+    color: var(--color-ivory);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Luxury Surface & Glassmorphism Utilities */
+.glass-dark {
+  background: rgba(21, 24, 23, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 164, 109, 0.16);
+}
+
+.glass-forest {
+  background: rgba(20, 37, 29, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(216, 188, 142, 0.18);
+}
+
+.glass-ivory {
+  background: rgba(244, 239, 229, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(20, 37, 29, 0.12);
+}
+
+.hairline-gold {
+  border-color: rgba(197, 164, 109, 0.22);
+}
+
+/* Custom Subtle Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #151817;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b332f;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a46d;
+}
